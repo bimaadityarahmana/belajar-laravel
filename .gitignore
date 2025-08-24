@@ -22,3 +22,10 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# Railway configuration files (keep these in repository)
+!railway.json
+!railway.toml
+!Procfile
+!railway-setup.md
+!deploy-railway.sh
